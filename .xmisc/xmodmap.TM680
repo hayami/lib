@@ -1,5 +1,0 @@
-!
-! TM680
-! - Shift + ESC -> [~]
-!
-keysym Escape = Escape asciitilde Escape
