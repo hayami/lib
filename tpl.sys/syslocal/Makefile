@@ -1,5 +1,5 @@
-PREFIX	:= $(shell printf "%s" "$$HOME/sys/local")
-SUDO	:=
+PREFIX	= $(HOME)/sys/local
+SUDO	=
 TMPDIR	= .tmp
 RKIVDIR	= /mnt/backup/tmp
 
