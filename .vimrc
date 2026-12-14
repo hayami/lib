@@ -10,7 +10,11 @@ set shiftwidth=8
 set softtabstop=8
 set termencoding=utf-8
 set encoding=utf-8
-set fileencodings=iso-2022-jp,utf-8,euc-jp,cp932
+if system('uname -n') =~# '^www'
+    set fileencodings=utf-8,euc-jp,cp932
+else
+    set fileencodings=iso-2022-jp,utf-8,euc-jp,cp932
+endif
 set ffs=unix,dos,mac
 "set ambiwidth=single
 set ambiwidth=double
